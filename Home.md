@@ -1,2 +1,2 @@
 # Welcome to the RantaPaRanta wiki!
-* Vision - se länk
+* Vision - [se länk](https://github.com/hfurhoff/RantaPaRanta/wiki/1-Vision)
